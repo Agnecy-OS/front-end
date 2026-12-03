@@ -6,4 +6,4 @@ Disallow: /workspaces/
 Disallow: /api/
 Disallow: /silent-check-sso.html
 
-Sitemap: https://agency-os.eyadsharkawy.tech/sitemap.xml
+Sitemap: https://triage-desk.eyadsharkawy.tech/sitemap.xml
