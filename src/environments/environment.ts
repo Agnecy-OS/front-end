@@ -2,8 +2,8 @@ import { AppEnvironment } from "../app/core/tokens/enviroment/environment.token"
 
 export const environment: AppEnvironment = {
   production: true,
-  apiUrl: "https://api.agency-os.eyadsharkawy.tech/api/v1",
-  wsUrl: "https://api.agency-os.eyadsharkawy.tech/ws-timer",
+  apiUrl: "https://agency-os-api.eyadsharkawy.tech/api/v1",
+  wsUrl: "https://agency-os-api.eyadsharkawy.tech/ws-timer",
   keycloak: {
     url: "https://keycloak.eyadsharkawy.tech",
     realm: "agency-os-realm",
